@@ -27,7 +27,7 @@ html {
 }
 
 body {
-    color: #666666;
+    color: #595757;
     font-size: 14px;
     font-family: 'Poppins', sans-serif;
     line-height: 1.80857;
@@ -261,7 +261,7 @@ button {
 
 .header_bg {
     background: #ffffff;
-    border-bottom: 1px solid #fc95c4;
+    border-bottom: 1px solid #ef64a2;
 }
 
 .bg-light {
